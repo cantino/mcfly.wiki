@@ -1,4 +1,4 @@
-@Konfekt contributed the following update script, saves to `~/bin` and could be run by a cron job.
+[@Konfekt](https://github.com/Konfekt) contributed the following update script, saves to `~/bin` and could be run by a cron job.
 
 ```sh
 #!/usr/bin/env sh
